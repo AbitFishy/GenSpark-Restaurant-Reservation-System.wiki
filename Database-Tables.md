@@ -29,6 +29,7 @@ Salt | Non-null, Salt   (String?)
 Reservation |  
 -- | --
 Id | Non-null, unique,   long
+ReservationHolder | UserAccount
 Time/Date | LocalDate,   non-null
 Number of   Guests | Non-null, int
 Status | enum {Pending, Confirmed, Arrived, Cancelled, Completed}
