@@ -21,9 +21,9 @@ Primary Name | String,   non-null
 Secondary Name   1 | String
 Secondary Name   2 | String
 Phone Number | String, non-null
-Password | Non-null, Encrypted   password (String?), length > 8, < 256, contains salt
-Username | Non-null,   String
-Email | Non-null,   String containing “@”
+Password | Non-null, bcrypt format
+Username | Non-null, unique,  String
+Email | Non-null, unique,  String containing “@”
 
 Reservation |  
 -- | --
