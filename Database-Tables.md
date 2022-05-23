@@ -22,7 +22,6 @@ Secondary Name   1 | String
 Secondary Name   2 | String
 Phone Number | String, non-null
 Password | Non-null, bcrypt format
-Username | Non-null, unique,  String
 Email | Non-null, unique,  String containing “@”
 
 Reservation |  
