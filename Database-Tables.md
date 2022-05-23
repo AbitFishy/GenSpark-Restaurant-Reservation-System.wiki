@@ -27,7 +27,7 @@ Email | unique,  String containing “@”
 Reservation |  
 -- | --
 Id | Non-null, unique,   long
-ReservationHolder | UserAccount by Id
+ReservationHolder | long (UserAccount by Id)
 Time/Date | LocalDate,   non-null
 Number of   Guests | Non-null, int
 Status | enum {Pending, Confirmed, Arrived, Cancelled, Completed}
