@@ -21,13 +21,13 @@ Primary Name | String,   non-null
 Secondary Name   1 | String
 Secondary Name   2 | String
 Phone Number | String, non-null
-Password | Non-null, bcrypt format
-Email | Non-null, unique,  String containing “@”
+Password | bcrypt format
+Email | unique,  String containing “@”
 
 Reservation |  
 -- | --
 Id | Non-null, unique,   long
-ReservationHolder | UserAccount
+ReservationHolder | UserAccount by Id
 Time/Date | LocalDate,   non-null
 Number of   Guests | Non-null, int
 Status | enum {Pending, Confirmed, Arrived, Cancelled, Completed}
