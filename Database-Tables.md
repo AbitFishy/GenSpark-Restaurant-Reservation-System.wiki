@@ -18,8 +18,6 @@ UserAccount|  
 -- | --
 Id | Non-null,   unique, long
 Primary Name | String,   non-null
-Secondary Name   1 | String
-Secondary Name   2 | String
 Phone Number | String, non-null
 Password | bcrypt format
 Email | unique,  String containing “@”
