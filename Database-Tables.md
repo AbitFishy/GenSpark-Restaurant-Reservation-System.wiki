@@ -26,9 +26,11 @@ Reservation |  
 -- | --
 Id | Non-null, unique,   long
 ReservationHolder | long (UserAccount by Id)
-Time/Date | LocalDate,   non-null
+Time/Date | String,   non-null
 Number of   Guests | Non-null, int
 Status | enum {Pending, Confirmed, Arrived, Cancelled, Completed}
+ReservationName | String, non-null
+ReservationNumber | String, non-null
 
 
 
