@@ -14,25 +14,27 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 
 
-UserAccount|  
+User|  
 -- | --
-Id | Non-null,   unique, long
+Id | Non-null,   unique,   Auto-Generated,   long
 Primary Name | String,   non-null
-Phone Number | String, non-null
 Password | bcrypt format
 Email | unique,  String containing “@”
+Reservation | Reservations(... ... ... ... ... ...)
 
 Reservation |  
 -- | --
-Id | Non-null, unique,   long
-ReservationHolder | long (UserAccount by Id)
+Id | Non-null,   unique,   Auto-Generated,   long
 Time/Date | String,   non-null
 Number of   Guests | Non-null, int
 Status | enum {Pending, Confirmed, Arrived, Cancelled, Completed}
 ReservationName | String, non-null
 ReservationNumber | String, non-null
 
-
+Role |
+-- | --
+ROLE_USER | Non-null, unique, enum
+ROLE_ADMIN | Non-null, unique, enum
 
 <!--EndFragment-->
 </body>
