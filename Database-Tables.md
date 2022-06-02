@@ -9,7 +9,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 </head>
 
-<body lang=EN-US style='tab-interval:.5in;word-wrap:break-word'>
+<body lang=EN-US;word-wrap:break-word'>
 <!--StartFragment-->
 
 
